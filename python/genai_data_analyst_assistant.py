@@ -1,0 +1,4 @@
+"""Generative AI-style churn assistant using synthetic data."""
+ANSWERS=[('What is the churn rate?', 'Insight: Churn rate is 21.36% (1,068 of 5,000 customers). Recommendation: prioritize retention offers for month-to-month and short-tenure customers.'), ('Which contract type churns most?', 'Insight: Month-to-Month churn is highest at 30.53%. Recommendation: promote annual plans with onboarding and service-quality checks.'), ('How much revenue is at risk?', 'Insight: Monthly revenue at risk is $83,702.98. Recommendation: create a save-play list ranked by monthly charges and support tickets.'), ('Which segment needs attention?', 'Insight: Small Business segment churn is 21.70%. Recommendation: review pricing, support experience, and product usage in this segment.')]
+if __name__=="__main__":
+    for q,a in ANSWERS: print(f"Q: {q}\nA: {a}\n")
