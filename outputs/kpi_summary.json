@@ -1,0 +1,7 @@
+{
+  "total_customers": 5000,
+  "churned_customers": 1068,
+  "churn_rate_percent": 21.36,
+  "monthly_revenue_at_risk": 83702.98,
+  "average_monthly_charges": 78.56
+}

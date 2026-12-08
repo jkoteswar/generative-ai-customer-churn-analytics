@@ -1,0 +1,5 @@
+- Analyzed 5,000 synthetic customers; overall churn rate is 21.36%.
+- Month-to-Month customers have the highest churn rate at 30.53%.
+- Small Business segment has the highest churn rate at 21.70%.
+- Monthly revenue at risk from churned customers is $83,702.98.
+- Customers with frequent support tickets and short tenure show higher churn risk.

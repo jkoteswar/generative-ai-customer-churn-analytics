@@ -1,0 +1,2 @@
+total_customers,churned_customers,churn_rate_percent,monthly_revenue_at_risk,average_monthly_charges
+5000,1068,21.36,83702.98,78.56
